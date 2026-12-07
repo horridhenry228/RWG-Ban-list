@@ -44,6 +44,7 @@ local isHardBanned = {
     7832717331, -- @SkyetheFurry1 (Your account has been permanently banned for the following reason: "Use of exploits". If you believe this is a mistake, you can file an appeal on our Discord server.)
     10153859220, -- @TjV0d / @SkyetheFurry1 ALT / HiddenAdmin (Your account has been permanently banned for the following reason: "Use of exploits". If you believe this is a mistake, you can file an appeal on our Discord server.)
     1294856719, -- @HiddenAdmin00 (Your account has been permanently banned for the following reason: "Use of exploits". If you believe this is a mistake, you can file an appeal on our Discord server.)
+    8213921243, -- @e0tga (Inappropriate behavior)
 }
 
 return {
