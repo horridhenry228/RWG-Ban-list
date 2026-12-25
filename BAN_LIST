@@ -6,7 +6,10 @@ local isShadowBanned = {
 
 local isHardBanned = {
     7445369648, -- DELETED ACCOUNT
-
+    5260693452, -- RTBF POLICY
+    7677937589, -- RTBF POLICY
+    
+    
     4435424646, -- @MiniHappyMill (BZD Studio Staff)
     788619646, -- @DenMasterHH (BZD Studio Staff)
     4962221774, -- @kflfrfi14 (BZD Studio Staff)
